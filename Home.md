@@ -1,5 +1,5 @@
 ### homeassistant-package-consumi ###
-
+<img src="https://github.com/riddik14/hassio-package-consumi/blob/main/output_DrKr3V.gif"> | 
 <img src="https://github.com/riddik14/hassio-package-consumi/blob/main/image_.png">
 
 ---------------------------
@@ -10,6 +10,7 @@ contatti: 'riddik14 - github - telegram @riddik14 - e - robertopiumatti - github
 
 - https://hassiohelp.eu/2019/03/02/controllo-consumi-costi/
 - https://hassiohelp.eu/author/legolas08/
+
 
 --------------------------
 **Sensori compatibili:**
@@ -24,10 +25,9 @@ contatti: 'riddik14 - github - telegram @riddik14 - e - robertopiumatti - github
 
 1. copiare il file pkg_tariffe_luce_consumi.yaml nella cartella "/config/packages" e modificarlo seguendo le istruzioni interne al file.
 
-
+'
    
- ' 
-##--------------------- IMPOSTAZIONI DEL PACKAGE ---------------------##'
+  ##--------------------- IMPOSTAZIONI DEL PACKAGE ---------------------##
   setting:
 
     # nel caso si disponga di un sensore di energia (kWh) inserirlo qua
@@ -57,7 +57,8 @@ contatti: 'riddik14 - github - telegram @riddik14 - e - robertopiumatti - github
     Accise: &accise 0.0227 
     #IVA
     Iva: &iva 10      
-##--------------------- IMPOSTAZIONI DEL PACKAGE ---------------------##     
+  ##--------------------- IMPOSTAZIONI DEL PACKAGE ---------------------##     
+    
 '
 
 
@@ -75,18 +76,30 @@ contatti: 'riddik14 - github - telegram @riddik14 - e - robertopiumatti - github
 
 
 
-aprire il file  lovelace-dash.txt e copiare il contenuto in una card manuale dalla dashbord del tuo assistente alla riga 8 della card mettere il sensore volt alla riga 31 il proprio sensore watt, infine salvare la card.
+aprire il file  lovelace-dash.txt o lovelace-dash-light.txt e copiarne il contenuto in una card manuale dalla dashbord del tuo assistente.
+Alla riga 8 della card mettere il sensore volt alla riga 32 il proprio sensore watt, infine salvare la card.
 
 ____________________________________
+
+in aggiunta suggerisco il seguente pacchetto di hassio help sempre di Mauro Cimino 
+_______________
+<img src="https://hassiohelp.eu/wp-content/uploads/2020/10/new-controllo-carichi_00.jpg">
+_______________
+https://hassiohelp.eu/2020/10/14/nuovo-controllo-carichi/
+
+
+====================================
+
 Per chi ha pannelli solari posso suggerire questa repository https://github.com/riddik14/tesla-style-solar-power-card
 
 
 <img src="https://github.com/reptilex/tesla-style-solar-power-card/raw/master/tesla-style-card-animation.gif">
-
 ____________________________________
+
 <a href="https://www.buymeacoffee.com/T1Pqksy" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/arial-black.png" alt="Buy Me A Coffee" style="height: 51px !important;width: 217px !important;" ></a>
 
-
 ------------------------------------
+
+
 Se il progetto ti è piaciuto clicca <a href="https://www.paypal.me/DomenicoCeccarelli">qui</a> per offrirmi un caffè
 
